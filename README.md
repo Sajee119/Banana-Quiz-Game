@@ -377,6 +377,10 @@ evidence to capture.
 - [Testing](./docs/testing.md) - automated commands and manual verification.
 - [References](./docs/references.md) - project, library, and external API
   sources.
+- [Documentation index](./docs/README.md) - complete supporting-evidence map.
+- [Submission evidence](./docs/submission-evidence.md) - assignment evidence
+  checklist.
+- [Video recording plan](./docs/video-script.md) - 10-minute recording outline.
 
 ## Attribution and academic submission
 

@@ -55,7 +55,7 @@ Keep the demo moving; leave the deeper explanation for the four themes.
 - Show a small, relevant part of Git history or branch history. Do not imply
   that a workflow was used unless the visible evidence confirms it.
 - If useful, show the corresponding project notes in
-  [docs/version-control.md](./docs/version-control.md).
+  [version-control.md](./version-control.md).
 
 **Speaking prompts**
 
@@ -80,9 +80,9 @@ verified Git history.
 - In the running game, demonstrate an answer or skip action and the resulting
   feedback.
 - Show the answer/timer handlers in
-  [GamePage.jsx](./client/src/pages/GamePage.jsx), then the corresponding
-  service logic in [game.service.js](./server/src/services/game.service.js).
-- Refer to [docs/events.md](./docs/events.md) if needed.
+  [GamePage.jsx](../client/src/pages/GamePage.jsx), then the corresponding
+  service logic in [game.service.js](../server/src/services/game.service.js).
+- Refer to [events.md](./events.md) if needed.
 
 **Speaking prompts**
 
@@ -102,9 +102,9 @@ verified Git history.
 **On screen**
 
 - Show the shared API client in
-  [client.js](./client/src/api/client.js) and a game request/route or the
-  architecture diagram in [docs/architecture.md](./docs/architecture.md).
-- Refer to [docs/interoperability.md](./docs/interoperability.md) for the
+  [client.js](../client/src/api/client.js) and a game request/route or the
+  architecture diagram in [architecture.md](./architecture.md).
+- Refer to [interoperability.md](./interoperability.md) for the
   boundaries and contract examples.
 
 **Speaking prompts**
@@ -129,7 +129,7 @@ verified Git history.
 - Show the sign-in or registration/verification experience using a test
   account; do not expose credentials or a live verification code.
 - Show the relevant auth/session code or
-  [docs/virtual-identity.md](./docs/virtual-identity.md).
+  [virtual-identity.md](./virtual-identity.md).
 
 **Speaking prompts**
 

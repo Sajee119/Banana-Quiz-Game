@@ -1,5 +1,8 @@
 # Testing and verification
 
+Capture command output and browser/API evidence before submission. A
+screenshot is stronger when it can be tied to a command, route, and result.
+
 Testing for Banana Quiz combines static checks, build verification, API
 boundary checks, and manual browser scenarios. The goal is to verify both the
 distributed components and the user-visible flows.
@@ -43,10 +46,12 @@ command is the configured test entry point; test files should be added under
 10. Inspect profile security data, change preferences, export data, and sign out
     other devices.
 11. Exercise Google/Facebook sign-in when provider credentials are configured.
-12. Open the Danger Zone, confirm deactivation requires `DELETE` (and the
+12. If login 2FA is enabled, verify an incorrect code fails and a correct code
+    completes sign-in; confirm trusted-device expiry and clearing behavior.
+13. Open the Danger Zone, confirm deactivation requires `DELETE` (and the
     current password for local accounts), and verify the account can no longer
     sign in.
-13. Repeat key flows with invalid input and confirm clear errors without
+14. Repeat key flows with invalid input and confirm clear errors without
     exposing private data.
 
 ## Email-verification assertions
@@ -62,6 +67,16 @@ command is the configured test entry point; test files should be added under
 - A correct OTP creates exactly one verified user, starts a session, and
   deletes the challenge.
 - OAuth accounts are reported as email-verified without an OTP.
+
+## Login 2FA and trusted-device assertions
+
+- A password login can return a pending 2FA challenge and must not establish
+  the session until the OTP is verified.
+- Wrong codes increase the challenge attempt count and respect its lock limit.
+- Resends follow the configured cooldown and resend limit.
+- A trusted-device token is stored as a hash; its cookie alone does not grant
+  authorization after expiry or after revocation/auth-version changes.
+- Clearing trusted devices removes the corresponding server records.
 
 ## Calculation-game assertions
 

@@ -1,5 +1,8 @@
 # Architecture
 
+This page describes the implemented distributed system and is supporting
+evidence for the assignment.
+
 ## Architecture diagram
 
 ```mermaid
@@ -118,7 +121,10 @@ Banana-Quiz-Game/
 │   ├── events.md
 │   ├── interoperability.md
 │   ├── references.md
+│   ├── README.md
+│   ├── submission-evidence.md
 │   ├── testing.md
+│   ├── video-script.md
 │   ├── version-control.md
 │   └── virtual-identity.md
 └── server/

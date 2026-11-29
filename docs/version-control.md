@@ -1,5 +1,9 @@
 # Version control
 
+Show only Git evidence that is present in the local or remote repository.
+The descriptions below explain workflow and structure; they do not prove that
+all changes received external code review.
+
 Banana Quiz is maintained as a Git repository. The repository history records
 incremental work on authentication, game play, UI refactoring, assets, and
 merge integration. This gives the project an auditable development history
@@ -23,6 +27,11 @@ instead of treating the final source tree as the only evidence of development.
 The history includes feature branches and merge commits, including separate
 authentication and game-play work. This demonstrates distributed development
 while preserving the final integration point on `main`.
+
+The repository also contains remote branches named `authentication`,
+`Database`, `game-play`, and `missing-and-errors`, in addition to `main`.
+Verify the relevant commit and merge before attributing work or a workflow
+decision to an author in the video.
 
 The current source also keeps client text, server mode configuration, API
 contracts, and assignment documentation aligned. Documentation changes should

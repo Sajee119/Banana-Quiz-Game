@@ -1,5 +1,8 @@
 # Virtual identity
 
+Use this page for identity and security evidence, but avoid claiming that the
+application is perfectly secure. Describe the controls and their limitations.
+
 Virtual identity is the representation of a player in a networked application.
 Banana Quiz creates an identity from a local account or an external OAuth
 identity, then uses a server-side session to authorize private calculation
@@ -18,6 +21,11 @@ games, saved scores, and profile data.
 6. Protected routes use `ensureAuthenticated` before accessing account or game
    data.
 7. Logout destroys the session and clears the browser cookie.
+
+Password-based sign-in can also start a login two-factor challenge. The server
+parks the pending sign-in, sends a 6-digit OTP, and only completes login after
+verification. An optional trusted-device cookie can authorize that browser for
+a limited period.
 
 Passwords are hashed with bcrypt and are not returned by the API. The server
 enforces the password policy; the client mirrors it with a live strength

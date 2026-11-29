@@ -1,5 +1,8 @@
 # References
 
+Package versions and resolved dependencies should be checked from the manifests
+and lock files at submission time.
+
 The following sources and technologies informed the implementation and should
 be acknowledged in the assignment submission.
 
@@ -23,6 +26,10 @@ be acknowledged in the assignment submission.
 - Joi validation: <https://joi.dev/api/>
 - Helmet: <https://helmetjs.github.io/>
 - Git documentation: <https://git-scm.com/doc>
+- Nodemon documentation: <https://nodemon.io/>
+- Web Audio API: <https://developer.mozilla.org/docs/Web/API/Web_Audio_API>
+- Framer Motion: <https://www.framer.com/motion/>
+- Lucide: <https://lucide.dev/>
 
 The Banana API is the source of the calculation puzzles used by the game. The
 server adapts its response into the internal `imageUrl` and `solution` shape,

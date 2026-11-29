@@ -1,5 +1,8 @@
 # Events and event-driven programming
 
+Use concrete source behavior and observed results for the video rather than
+describing events as an abstract programming concept.
+
 Banana Quiz combines browser events, asynchronous HTTP events, timer events,
 and server-side domain events. The user interface reacts to events rather than
 running as one linear procedure.
@@ -49,6 +52,11 @@ the correct feedback.
 Authentication attempts are recorded as `LoginEvent` documents for both
 successful and failed attempts. The login history service also derives device
 summaries and removes old records to keep the history bounded.
+
+The login and email-verification flows also expose status, countdown, resend,
+wrong-code, lock, and trusted-device events. React consumes these states and
+updates the browser while the server remains the authority for authentication
+and authorization.
 
 ## Event flow
 

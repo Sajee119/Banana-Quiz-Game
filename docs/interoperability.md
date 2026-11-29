@@ -1,5 +1,9 @@
 # Interoperability
 
+Use exact protocols and data formats from this document in the video. The
+project's interoperability depends on agreed contracts, not just the presence
+of external libraries.
+
 Interoperability is the ability of separate systems to exchange data and
 operate together. Banana Quiz demonstrates this through the React client,
 Express API, MongoDB persistence, OAuth providers, email delivery, and the
@@ -14,6 +18,8 @@ external Banana question service.
 | Express and Banana API | HTTP request with timeout/retry handling | banana question image and solution |
 | Express and Google/Facebook | Passport OAuth callbacks | provider identity and profile information |
 | Express and SMTP | Nodemailer | email OTPs, password reset, welcome, and login notifications |
+| Express and login 2FA | Internal challenge records + SMTP | 6-digit challenge, expiry, attempts, and trusted-device status |
+| Express and contact form | JSON REST over HTTP | visitor name, email, subject, and message |
 
 The client uses a shared Axios instance in
 [client.js](../client/src/api/client.js). It sends cookies with
